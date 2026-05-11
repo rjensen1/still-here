@@ -341,6 +341,12 @@ pain:1
 flags:BASH_DOOR | SPIRIT | CLEAR_WEB
 desc:Person/Human
 
+name:person-fast
+glyph:p
+pain:1
+flags:BASH_DOOR | SPIRIT | CLEAR_WEB
+desc:Person/Human (fast variant)
+
 # A grab-bag of four-legged things with no real defining quality
 name:quadruped
 glyph:q
